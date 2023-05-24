@@ -5,7 +5,7 @@ Instrument classes represent these swaps, and may be unique to an exchange as ea
 which may be different from exchange to exchange.
 
 ## How to create a new instrument
-An instrument file begins with "Instrument_" and defines a class with a parent class of "Instrument".
+An instrument file begins with "Instrument_" and should be stored in the instruments directory.  An instrument file contains a class with a parent class of "Instrument".
 
 Any new instrument class should be imported into "Instruments.py".
 
