@@ -1,4 +1,4 @@
 # Welcome to Algo-weaver
 
-[[Instruments]]
-[[Communicators]]
+- [[Instruments]]
+- [[Communicators]]
