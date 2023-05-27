@@ -5,13 +5,13 @@ The main methods of a backtest are:
 - Set up the class parameters and use an [[exchange]] object (e.g. Binance) and an [[instrument]] object (e.g. BTCUSDT) to load data from the exchange.
 - They then use [[indicators]] object to calculate custom indicators on the data.
 
-## Backtests -> Run.
+## Run
 - Step through the candles and execute the [[strategy]] object as it goes to determine profitability, win ratio etc.
 
-## Backtests -> Report.
+## Report
 - Print the results of the backtest to console.
 
-## Backtests -> Graph.
+## Graph
 - Produce a chart of the backtest using a defined [[chart]] object.
 
 
