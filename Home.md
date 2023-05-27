@@ -5,6 +5,7 @@ You should be somewhat familiar with Python if you want to use Algo-weaver.  It'
 
 Say you invented a new trading indicator that you thought might make you money and you decided to use Algo-weaver as your platform to do it.  The high-level steps you would follow would be:
 - Use an [[exchange|exchanges]] already set up in Algo-weaver, or create a new one.
+- Use a [[dataset|datasets]] already set up in Algo-weaver, or create a new one.
 - Use an [[instrument|instruments]] already set up in Algo-weaver, or create a new one.
 - Create a new [[indicator|indicators]].
 - Create a new [[strategy|strategies]] that uses your indicator, or even a combination of indicators to create [[orders]].
