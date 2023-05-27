@@ -1,5 +1,6 @@
 Backtests are wrapper objects which calculate [[indicators]] on data about an [[instrument]] obtained from an [[exchange]] to run a [[strategy]] on the data and provide feedback by way of a report and a [[graph]].
 
+Backtest objects should have the "Backtest" parent class.
 The main methods of a backtest are:
 ## Initialise
 - Set up the class parameters and use an [[exchange]] object (e.g. Binance) and an [[instrument]] object (e.g. BTCUSDT) to load data from the exchange.
