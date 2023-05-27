@@ -1,7 +1,7 @@
 # Methods
 ## Triggers
 #### should_long
-Purpose: Implement the logic to return True if Algo-weaver should create a buy [[order|orders]], and False otherwise.
+**Purpose:** Implement the logic to return True if Algo-weaver should create a buy [[order|orders]], and False otherwise.
 
 #### should_modify_long
 **Purpose:** Implement the logic to return True if Algo-weaver should modify an existing long position, and False otherwise.
