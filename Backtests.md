@@ -1,4 +1,4 @@
-Backtests are wrapper objects use [[indicator|indicators]] objects which calculate trading indicators on data about an [[instrument|instruments]] obtained from an [[exchange|exchanges]] to run a [[strategy|strategies]] on the data and provide feedback by way of a report and a [[graph|graphs]].
+Backtests are wrapper objects that use [[indicator|indicators]] objects to calculate trading indicators on data about an [[instrument|instruments]] obtained from an [[exchange|exchanges]] to run a [[strategy|strategies]] on the data and provide feedback by way of a report and a [[graph|graphs]].
 
 Backtest objects should have the "Backtest" parent class.
 The main methods of a backtest are:
