@@ -1,0 +1,1 @@
+Orders are objects created in [[strategies]] and which are passed to [[exchanges]] to execute.
