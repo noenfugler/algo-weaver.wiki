@@ -7,7 +7,7 @@ Say you invented a new trading indicator that you thought might make you money a
 - Use an [[exchange|exchanges]] already set up in Algo-weaver, or create a new one.
 - Use an [[instrument|instruments]] already set up in Algo-weaver, or create a new one.
 - Create a new [[indicator|indicators]].
-- Create a new [[strategy|strategies]] that uses your indicator, or even a combination of indicators.
+- Create a new [[strategy|strategies]] that uses your indicator, or even a combination of indicators to create [[orders]].
 - Create a new [[graph|graphs]] to display the indicator and the trading results of the strategy.
 - (Optionally) create or use a [[communicator|communicators]] to interact with Also-weaver remotely.
 - Create a new [[backtest|backtests]] to pull everything so far together
