@@ -1,3 +1,5 @@
+This documentation is currently under construction!
+
 # Welcome to Algo-weaver
 Algo-weaver is a algorithmic trading platform written in Python.  This program is made available with a GPL v3 license.  Please familiarise yourself with the terms of this licence.  No closed-sourcing or commercialising any of this code.
 
