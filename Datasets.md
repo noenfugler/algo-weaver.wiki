@@ -1,1 +1,1 @@
-Datasets define the time data for retrieval.  Examples in clued start data & time, timeframe, end date & time.
+Datasets define the time data for retrieval.  Examples include start data & time, timeframe, end date & time.
